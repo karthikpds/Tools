@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Base64 encoder – Tools</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="../index.html">← All tools</a></nav>
+    <h1>Base64 encoder</h1>
+
+    <label for="input">Text</label>
+    <textarea id="input" rows="7" spellcheck="false" autofocus></textarea>
+
+    <label class="check">
+      <input type="checkbox" id="url-safe">
+      URL-safe (uses <code>-</code> and <code>_</code>, no padding)
+    </label>
+
+    <label for="output">Base64</label>
+    <textarea id="output" rows="7" spellcheck="false" readonly></textarea>
+
+    <div class="actions">
+      <button type="button" id="copy" disabled>Copy</button>
+      <a href="../base64-decode/index.html">Decode instead</a>
+    </div>
+  </main>
+
+  <script src="../assets/base64.js"></script>
+  <script src="../assets/copy.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>
