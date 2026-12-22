@@ -8,7 +8,9 @@ Small utilities that run entirely in your browser. Nothing you type is sent anyw
 
 ## Use
 
-Download or clone the repo and open `index.html` in a browser. There is nothing to install or build.
+Open **https://karthikpds.github.io/Tools/**
+
+To use the tools offline, download or clone the repo and open `index.html` in a browser. There is nothing to install or build.
 
 ## Add a tool
 
