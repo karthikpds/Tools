@@ -54,7 +54,7 @@ label, legend { display: block; margin-bottom: 0.375rem; font-weight: 600; }
 input { accent-color: var(--accent); }
 input[type="range"] { width: 100%; margin: 0; }
 
-textarea {
+textarea, .field {
   display: block;
   width: 100%;
   margin-bottom: 1rem;
@@ -68,13 +68,23 @@ textarea {
   overflow-wrap: anywhere;
   resize: vertical;
 }
-textarea[aria-invalid="true"] { border-color: var(--error); }
+[aria-invalid="true"] { border-color: var(--error); }
 .check + label:not(.check) { margin-top: 1rem; }
+.choice { max-width: 14rem; }
 .password { margin-bottom: 0.5rem; font-size: 1.25rem; }
 
 .hint, .error { min-height: 1.5em; margin: 0 0 1rem; }
 .hint { color: var(--muted); }
 .error { margin-top: -0.5rem; color: var(--error); }
+
+.times { margin: 0 0 1rem; }
+.times div { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: 0.375rem 0; border-bottom: 1px solid var(--line); }
+.times dt { width: 6rem; font-weight: 600; }
+.times dd { margin: 0; }
+.times:empty { display: none; }
+
+.copy-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.copy-row .field { flex: 1; min-width: 0; margin: 0; }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; }
 

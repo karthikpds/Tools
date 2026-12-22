@@ -5,6 +5,10 @@ Small utilities that run entirely in your browser. Nothing you type is sent anyw
 - **Base64 encoder**: text to Base64, with a URL-safe option
 - **Base64 decoder**: Base64 to text, standard or URL-safe, with or without padding
 - **Password generator**: random passwords from the browser's cryptographic random source
+- **JSON formatter**: tidy, minify and validate JSON, with the line and column of any error
+- **JWT decoder**: a token's header, payload and expiry (it does not check the signature)
+- **Timestamp converter**: Unix time to a date and back, in local time and UTC
+- **UUID generator**: random (version 4) or time-ordered (version 7), up to 1000 at once
 
 ## Use
 
